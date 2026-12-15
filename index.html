@@ -237,13 +237,21 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 </script>
 
 <style>
-.cds{background-color:var(--m2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M60 18 L66 54 L102 60 L66 66 L60 102 L54 66 L18 60 L54 54Z' fill='none' stroke='%23cf9d7a' stroke-opacity='.18'/%3E%3Cpath d='M0 0 L4 6 L0 12 L-4 6Z M120 0 L124 6 L120 12 L116 6Z' fill='%23cf9d7a' fill-opacity='.12'/%3E%3C/svg%3E"),linear-gradient(var(--m2),#2e0a0b);background-blend-mode:normal}
 .cd{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:start;gap:6px;max-width:380px;margin:26px auto 18px}
 .box{aspect-ratio:1;max-width:78px;width:100%;margin:0 auto;border:1px solid rgba(241,238,226,.5);background:rgba(255,255,255,.07);border-radius:2px;display:flex;align-items:center;justify-content:center;font:500 clamp(24px,7cqw,32px) "Cormorant Garamond",serif}
 .box.t{animation:tick .45s ease-out}
 .cd small{display:block;margin-top:8px;font:500 9px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e6cdbb}
 .dot{color:var(--cu);padding-top:24px}
 @keyframes tick{from{opacity:.35;transform:translateY(-6px)}to{opacity:1;transform:none}}
+/* countdown: gold rings that fill as time passes */
+.cds{background:radial-gradient(75% 55% at 50% 58%,#6e2626,#3d0e0f 68%,#2a0909)}
+.cd{grid-template-columns:repeat(4,1fr);gap:10px;max-width:360px}
+.dot{display:none}
+.cd>div{position:relative}
+.ring{display:block;position:absolute;left:50%;top:0;width:100%;max-width:78px;aspect-ratio:1;transform:translateX(-50%) rotate(-90deg)}
+.ring circle{fill:none;stroke-width:3}.ring .tr{stroke:rgba(224,184,150,.22)}.ring .pr{stroke:#e0b896;stroke-linecap:round;transition:stroke-dashoffset .6s}
+.box{border:0;background:radial-gradient(circle,rgba(255,240,225,.08),transparent 70%);border-radius:50%;color:#fbeee2}
+.cd small{color:#e0b896}
 </style>
 <section class="sec cds" id="countdown">
  <div class="wrap rv">
@@ -310,7 +318,11 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
   boxes.forEach((b,i)=>{if(b.textContent!==v[i]){b.textContent=v[i];b.classList.remove('t');void b.offsetWidth;b.classList.add('t')}});
   if(s===0){note.textContent='Alhamdulillah, the day is here';clearInterval(timer)}
  };
- const timer=setInterval(tick,1000);tick();
+ const C=2*Math.PI*46,cap=[30,24,60,60];
+ boxes.forEach((b,i)=>b.insertAdjacentHTML('beforebegin',`<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="46"/><circle class="pr" cx="50" cy="50" r="46" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>`));
+ const rings=[...document.querySelectorAll('#cd .ring .pr')];
+ const ringTick=()=>boxes.forEach((b,i)=>{const n=Math.min(+b.textContent||0,cap[i]);rings[i].style.strokeDashoffset=C*(1-n/cap[i])});
+ const timer=setInterval(()=>{tick();ringTick()},1000);tick();ringTick();
 }
 </script>
 <style>
