@@ -137,7 +137,7 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 .fm{font:400 clamp(22px,5.6cqw,27px)/1.35 "Cormorant Garamond",serif;margin:0}
 .fm small{display:block;font-size:.72em;color:#e6cdbb;margin-top:4px}
 .amp{font:400 46px/1 "Great Vibes",cursive;color:var(--cu);margin:10px 0}
-.inv{font:italic 400 clamp(19px,4.8cqw,22px)/1.5 "Cormorant Garamond",serif;color:#efd9c8;margin:26px auto;max-width:24em}
+.inv{font:italic 400 clamp(16px,4.1cqw,18px)/1.5 "Cormorant Garamond",serif;color:#efd9c8;margin:26px auto;max-width:24em}
 .arch{position:relative;border:1px solid rgba(207,157,122,.55);border-radius:220px 220px 6px 6px;padding:64px 22px 40px;margin-top:24px;background:linear-gradient(rgba(255,255,255,.03),rgba(255,255,255,0))}
 /* ivory card: the arch is a cream card on the maroon section, so the names read clearly */
 .gp{font:400 13px/1.6 Jost,system-ui,sans-serif;letter-spacing:.02em;color:#7a4a3a;margin:6px 0 0}.amp.s{font-size:32px;margin:8px 0 6px}
@@ -323,7 +323,6 @@ textarea.wf{resize:vertical;min-height:92px}
 .fnav a::after{content:"";position:absolute;left:0;right:.22em;bottom:3px;height:1px;background:var(--cu);transform:scaleX(0);transition:transform .3s}
 .fnav a:hover{color:var(--cu2)}.fnav a:hover::after{transform:scaleX(1)}
 .fbl{font:italic 400 14px/1.5 "Cormorant Garamond",serif;color:rgba(207,157,122,.65)}
-.foot{margin-top:10px;font-size:9px;color:rgba(219,174,143,.42)}
 </style>
 <section class="sec end">
  <div class="wrap rv">
@@ -337,7 +336,6 @@ textarea.wf{resize:vertical;min-height:92px}
 <footer class="efoot">
    <ul class="fnav"><li><a href="#top">Home</a></li><li><a href="#couple">Couple</a></li><li><a href="#family">Families</a></li><li><a href="#wedding">Wedding</a></li><li><a href="#countdown">Countdown</a></li><li><a href="#wishes">Wishes</a></li></ul>
    <div class="fbl">May your days be filled with love and laughter.</div>
-   <div class="eb foot">With duas · Manjeri</div>
 </footer>
 <script>
 /* Blessings wall. WISH_API = Google Apps Script web-app URL (shared wall for everyone).
@@ -425,7 +423,10 @@ load()})();
 #opener.out{opacity:0;transform:scale(1.05);pointer-events:none}
 html.locked,html.locked body{overflow:hidden}
 .op-in{display:flex;flex-direction:column;align-items:center;padding:24px}
-.op-man{width:104px;height:104px;margin-bottom:26px;animation:slowSpin 30s linear infinite;filter:drop-shadow(0 0 8px rgba(207,157,122,.3))}
+.op-man{width:84px;height:104px;margin-bottom:26px;animation:opGlow 4s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(207,157,122,.3))}
+.op-star{transform-origin:63px 52px;animation:opTw 2.6s ease-in-out infinite}
+@keyframes opGlow{50%{filter:drop-shadow(0 0 16px rgba(224,184,150,.55))}}
+@keyframes opTw{50%{opacity:.45;transform:scale(.8)}}
 .op-mono{font:400 44px/1.05 Allura,"Great Vibes",cursive;color:#e0b896;animation:breathe 2.4s ease-in-out infinite}
 .op-txt{margin:10px 0 28px;font:500 10.5px Jost,system-ui,sans-serif;letter-spacing:.35em;padding-left:.35em;text-transform:uppercase;color:#f1e4dc;opacity:.75}
 .op-btn{border:1px solid #cf9d7a;background:transparent;color:#e0b896;padding:14px 34px;min-height:46px;font:500 11.5px Jost,system-ui,sans-serif;letter-spacing:.25em;text-transform:uppercase;border-radius:4px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s,transform .3s}
@@ -447,7 +448,17 @@ html.locked,html.locked body{overflow:hidden}
 </style>
 <div id="opener" role="dialog" aria-modal="true" aria-label="Wedding invitation">
  <div class="op-in">
-  <svg class="op-man" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#cf9d7a"><circle cx="50" cy="50" r="45" stroke-width=".8" opacity=".35"/><circle cx="50" cy="50" r="35" stroke-width=".8" stroke-dasharray="4 4" opacity=".55"/><circle cx="50" cy="50" r="25" stroke-width=".6" opacity=".45"/><g stroke-width=".8" opacity=".85"><path d="M50 5v90M5 50h90M18 18l64 64M18 82l64-64"/><rect x="42" y="42" width="16" height="16" transform="rotate(45 50 50)"/></g></svg>
+  <svg class="op-man" viewBox="0 0 100 124" aria-hidden="true">
+   <defs><mask id="opCres"><rect width="100" height="124" fill="#fff"/><circle cx="56.5" cy="64" r="14.5" fill="#000"/></mask></defs>
+   <g fill="none" stroke="#cf9d7a" stroke-linecap="round">
+    <path d="M14 120V56C14 32 30 14 50 4C70 14 86 32 86 56V120" stroke-width="1.1" opacity=".75"/>
+    <path d="M22 120V58C22 38 34 24 50 15C66 24 78 38 78 58V120" stroke-width=".7" stroke-dasharray="3 3" opacity=".45"/>
+    <path d="M8 120H92" stroke-width=".8" opacity=".5"/>
+   </g>
+   <circle cx="50" cy="68" r="17" fill="#e0b896" mask="url(#opCres)"/>
+   <path d="M63 46l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" fill="#e0b896" class="op-star"/>
+   <circle cx="50" cy="4" r="1.6" fill="#cf9d7a"/>
+  </svg>
   <div class="op-mono">Fadil &amp; Aysha</div>
   <div class="op-txt">You are cordially invited</div>
   <button class="op-btn" id="openInv">Open invitation</button>
