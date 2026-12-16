@@ -10,7 +10,7 @@
 <meta property="og:description" content="Wednesday, 30 December 2026 · 11:30 AM to 2:30 PM · VP Hall, Nilambur Road, Manjeri">
 <meta name="theme-color" content="#3f0f10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%233f0f10' stroke='%23cf9d7a' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='%23e0b896'%3EF%26amp;F%3C/text%3E%3C/svg%3E">
-<meta name="claude:search" content="A digital wedding invitation page in deep maroon, blush and copper gold, opening on a looping video where maroon curtains part to reveal the Bismillah, the couple's names and the date, with a small cut-out clip of the couple walking and dancing in the corner. Guests scroll through a Quran verse, the families and grandparents on an ivory arch card, the wedding date on a calendar, the time on a clock, the venue on an embedded map with map and calendar buttons, a live countdown over a star pattern, and a closing note. Also called an e-invite or online wedding card.">
+<meta name="claude:search" content="A digital wedding invitation page in deep maroon, blush and copper gold, opening on a looping video where maroon curtains part to reveal the Bismillah, the couple's names and the date, with a small cut-out clip of the couple walking and dancing in the corner. It opens on a maroon screen with a spinning gold mandala and an Open invitation button that starts background music, with a round play and pause button. Guests scroll through a portrait of the couple on an ivory card, the families and grandparents on an ivory arch card, the wedding date on a calendar, the time on a clock, the venue on an embedded map with map and calendar buttons, a live countdown over a star pattern, and a closing note. Also called an e-invite or online wedding card.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@400;500&family=Noto+Serif:wght@400&display=swap" rel="stylesheet">
@@ -31,7 +31,6 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
-<script>{const v=new URLSearchParams(location.search).get("mp");if(/^[1-4]$/.test(v))document.documentElement.classList.add("m"+v)}</script>
 </head>
 <body>
 
@@ -54,7 +53,7 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 <nav class="nav">
  <button id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="ml"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 1h16M1 7h16M1 13h16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
  <ul id="ml" hidden>
-  <li><a href="#top">Home</a></li><li><a href="#verse">Blessing</a></li><li><a href="#family">Families</a></li><li><a href="#wedding">The wedding</a></li><li><a href="#countdown">Countdown</a></li><li><a href="#wishes">Wishes</a></li>
+  <li><a href="#top">Home</a></li><li><a href="#couple">The Couple</a></li><li><a href="#family">Families</a></li><li><a href="#wedding">The wedding</a></li><li><a href="#countdown">Countdown</a></li><li><a href="#wishes">Wishes</a></li>
  </ul>
 </nav>
 
@@ -104,19 +103,32 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 </script>
 
 <style>
-.verse{background:radial-gradient(90% 70% at 50% 42%,var(--m2),var(--m))}
-.ar{font-family:Amiri,serif;font-size:clamp(26px,7cqw,36px);line-height:1.7;color:var(--cu2);margin:0}
-.en{font:italic 400 clamp(21px,5cqw,26px)/1.45 "Cormorant Garamond",serif;margin:16px 0 10px}
-.bl{font:400 clamp(20px,5cqw,24px)/1.45 "Cormorant Garamond",serif;color:#efd9c8;margin-top:28px}
+.cpls{background:radial-gradient(90% 70% at 50% 42%,var(--m2),var(--m))}
+.cpls h2{margin:0}
+.cdiv{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--cu);margin:14px auto 30px;max-width:300px;font-size:13px}
+.cdiv::before,.cdiv::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--cu))}.cdiv::after{transform:scaleX(-1)}
+.ccard{position:relative;max-width:340px;margin:0 auto;padding:16px 16px 26px;border-radius:22px;background:radial-gradient(120% 80% at 50% 20%,#fffaf3,#f4e6d8 70%,#ecd9c7);border:1.5px solid #cf9d7a;box-shadow:0 0 0 6px rgba(207,157,122,.18),0 18px 40px rgba(0,0,0,.35)}
+.ccard::before{content:"";position:absolute;inset:7px;border:1px dashed rgba(162,104,76,.35);border-radius:16px;pointer-events:none}
+.cimg{position:relative;border-radius:150px 150px 12px 12px;overflow:hidden;aspect-ratio:2/3;background:#ecd9c7;box-shadow:0 6px 18px rgba(63,15,16,.25)}
+.cimg img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.ccard:hover .cimg img{transform:scale(1.04)}
+.cname{font:400 clamp(38px,10.5cqw,50px)/1.1 Allura,"Great Vibes",cursive;color:#6c2224;margin:18px 0 4px}
+.csub{font:500 11px/1.4 Jost,system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#a2684c}
+.leaf{display:block;margin:34px auto 0;width:160px;height:24px}
 </style>
-<section class="sec verse" id="verse">
- <span class="dia" style="left:9%;top:22%"></span><span class="dia" style="right:12%;top:30%;animation-delay:2s"></span><span class="dia" style="left:18%;bottom:16%;animation-delay:4s"></span>
+<section class="sec cpls" id="couple">
+ <span class="dia" style="left:9%;top:12%"></span><span class="dia" style="right:10%;top:40%;animation-delay:2s"></span><span class="dia" style="left:12%;bottom:12%;animation-delay:4s"></span>
  <div class="wrap rv">
-  <p class="ar" lang="ar" dir="rtl">هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ</p>
-  <p class="en">“They are a garment for you<br>and you are a garment for them.”</p>
-  <div class="eb">Surah Al-Baqarah 2:187</div>
-  <div class="orn">✦</div>
-  <p class="bl">Two hearts, one beautiful journey,<br>and a lifetime written by Allah.</p>
+  <h2>The Couple</h2>
+  <div class="cdiv">✦</div>
+  <figure class="ccard" style="margin:0 auto">
+   <div class="cimg"><img src="couple-portrait.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Muhammed Fadil and Aysha Fidha"></div>
+   <figcaption>
+    <div class="cname">Fadil &amp; Aysha</div>
+    <div class="csub">Together with their families</div>
+   </figcaption>
+  </figure>
+  <svg class="leaf" viewBox="0 0 160 24" aria-hidden="true"><path d="M0 12H62M98 12H160" stroke="#cf9d7a" stroke-width=".8" opacity=".7"/><path d="M80 2C80 2 77 9 70 12C77 15 80 22 80 22C80 22 83 15 90 12C83 9 80 2 80 2Z" fill="#cf9d7a"/></svg>
  </div>
 </section>
 
@@ -126,11 +138,11 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 .fm small{display:block;font-size:.72em;color:#e6cdbb;margin-top:4px}
 .amp{font:400 46px/1 "Great Vibes",cursive;color:var(--cu);margin:10px 0}
 .inv{font:italic 400 clamp(19px,4.8cqw,22px)/1.5 "Cormorant Garamond",serif;color:#efd9c8;margin:26px auto;max-width:24em}
-.cpl{font:400 clamp(46px,13cqw,64px)/1.05 Allura,"Great Vibes",cursive;color:var(--cu2)}
+.cpl{font:400 clamp(30px,8.2cqw,40px)/1.15 Allura,"Great Vibes",cursive;color:var(--cu2);white-space:nowrap}
 .arch{position:relative;border:1px solid rgba(207,157,122,.55);border-radius:220px 220px 6px 6px;padding:64px 22px 40px;margin-top:24px;background:linear-gradient(rgba(255,255,255,.03),rgba(255,255,255,0))}
 /* ivory card: the arch is a cream card on the maroon section, so the names read clearly */
 .gp{font:400 13px/1.6 Jost,system-ui,sans-serif;letter-spacing:.02em;color:#7a4a3a;margin:6px 0 0}.amp.s{font-size:32px;margin:8px 0 6px}
-.arch .fm{color:#4a1a1a}.arch .fm small{color:#7a4a3a}.arch .amp{color:#a2684c}.arch .inv{color:#6d3a35}.arch .cpl{color:#6c2224}.arch .eb{color:#9a5f48}
+.arch .fm{color:#4a1a1a}.arch .fm small{color:#7a4a3a}.arch .amp{color:#a2684c}.arch .inv{color:#6d3a35}.arch .cpl{color:#6c2224}.arch .eb{color:#9a5f48;font-size:10px;letter-spacing:.28em;line-height:1.7;text-wrap:balance}
 .arch{background:radial-gradient(120% 80% at 50% 20%,#fffaf3,#f4e6d8 70%,#ecd9c7);border:1.5px solid #cf9d7a;box-shadow:0 0 0 6px rgba(207,157,122,.18),0 18px 40px rgba(0,0,0,.35)}
 </style>
 <section class="sec fam" id="family">
@@ -162,13 +174,13 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 <section class="sec wed" id="wedding">
  <span class="dia" style="right:8%;top:18%;animation-delay:1s"></span><span class="dia" style="left:7%;bottom:22%;animation-delay:3s"></span>
  <div class="wrap">
-  <div class="rv"><div class="eb">Save the date</div><h2>The Wedding</h2><div class="orn">✦</div></div>
+  <div class="rv"><div class="eb">Save the date</div><h2>The Reception</h2><div class="orn">✦</div></div>
 
   <div class="wdv">
    <div class="tri rv">
     <div class="ivc"><small class="tl">Date</small><div class="mh sm">December <span>2026</span></div><div class="calg"></div><p class="cap">Wednesday, 30 December</p></div>
     <div class="ivc"><small class="tl">Time</small><div class="clk"></div><p class="big">11:30 <i>AM</i> – 2:30 <i>PM</i></p><p class="cap">Three hours of celebration</p></div>
-    <div class="ivc wide"><small class="tl">Venue</small><div class="mapf"><iframe class="gmap" title="Map of VP Hall, Nilambur Road, Manjeri" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span class="pinx" aria-hidden="true"><svg viewBox="0 0 30 40"><path d="M15 39s13-12.4 13-22A13 13 0 0 0 2 17c0 9.6 13 22 13 22Z" fill="#6c2224" stroke="#fbf4ec" stroke-width="2"/><circle cx="15" cy="16" r="5" fill="#e0b896"/></svg></span><span class="mcap" aria-hidden="true">VP Hall · Manjeri</span></div><p class="big">VP Hall</p><p class="cap">Nilambur Road, Manjeri</p></div>
+    <div class="ivc wide"><small class="tl">Venue</small><div class="mapf"><iframe class="gmap" title="Map of VP Hall, Nilambur Road, Manjeri" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span class="pinx" aria-hidden="true"><svg viewBox="0 0 30 40"><path d="M15 39s13-12.4 13-22A13 13 0 0 0 2 17c0 9.6 13 22 13 22Z" fill="#6c2224" stroke="#fbf4ec" stroke-width="2"/><circle cx="15" cy="16" r="5" fill="#e0b896"/></svg></span></div><p class="big">VP Hall</p><p class="cap">Nilambur Road, Manjeri</p></div>
    </div>
   </div>
 
@@ -188,37 +200,26 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 .calg span{display:grid;place-items:center;aspect-ratio:1;font:500 16px "Cormorant Garamond",serif;color:#5a2a26;border-radius:50%}
 .calg span.on{background:#6c2224;color:#fbf4ec;font-weight:600;box-shadow:0 0 0 3px #fbf4ec,0 0 0 4.5px #cf9d7a;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 3px #fbf4ec,0 0 0 7px rgba(207,157,122,.55)}}
-.ivc small{display:block;font:500 9.5px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#9a5f48}
+.ivc small{display:block;font:500 10px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#9a5f48}
 .ivc b{display:block;font:500 clamp(19px,5cqw,23px)/1.25 "Cormorant Garamond",serif;margin-top:4px}
 .ivc i,.big i{font-style:normal;font-size:.68em;letter-spacing:.08em}
 .ivc em{display:block;font:italic 400 16px "Cormorant Garamond",serif;color:#7a4a3a}
 .mapf{position:relative;margin-top:20px;border:1.5px solid #cf9d7a;border-radius:4px;overflow:hidden;background:#ecd9c7;box-shadow:inset 0 0 0 4px #fbf4ec}
-.mapf iframe{display:block;width:100%;height:230px;border:0;filter:sepia(.25) saturate(.9)}
+.mapf iframe{display:block;width:100%;height:150px;border:0;filter:sepia(.25) saturate(.9)}
 .tri{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
 .tri .ivc{margin:0;padding:20px 12px}.tri .wide{grid-column:1/-1}
 .tri .mapf{margin-top:12px}
 .tl{margin-bottom:10px}
-.tri .calg{gap:1px}.tri .calg span{font-size:13px}.tri .ivc .calg b{font-size:7.5px;letter-spacing:.08em}
+.tri .calg{gap:1px}.tri .calg span{font-size:13px}.tri .ivc .calg b{font-size:8.5px;letter-spacing:.04em}
 .big{font:500 clamp(18px,5cqw,22px)/1.2 "Cormorant Garamond",serif;margin:12px 0 2px;color:#4a1a1a}
 .cap{font:italic 400 15px "Cormorant Garamond",serif;color:#7a4a3a;margin:4px 0 0}
 .clk svg{width:min(130px,100%);height:auto}
 @media (max-width:420px){.tri .calg span{font-size:12px}}
-.pinx,.mcap{display:none}
-/* map design options under review: index.html?mp=1..4 */
-.m1 .tri .mapf{border-radius:170px 170px 6px 6px;border:2px solid #cf9d7a;box-shadow:inset 0 0 0 5px #fbf4ec,0 0 0 5px rgba(207,157,122,.22);max-width:340px;margin-left:auto;margin-right:auto}
-.m1 .mapf iframe{height:320px}
-.m2 .mapf iframe{height:260px;filter:grayscale(1) sepia(.6) saturate(1.7) hue-rotate(-18deg) contrast(.92) brightness(1.03)}
-.m2 .mapf::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 40px rgba(108,34,36,.35);background:radial-gradient(closest-side,transparent 70%,rgba(108,34,36,.12))}
-.m2 .pinx{display:block;position:absolute;left:50%;top:50%;width:30px;transform:translate(-50%,-100%);filter:drop-shadow(0 3px 4px rgba(0,0,0,.4));pointer-events:none;animation:drop 1.8s ease-in-out infinite}
+/* map: warm tinted map with a maroon pin */
+.mapf iframe{height:160px;filter:grayscale(1) sepia(.6) saturate(1.7) hue-rotate(-18deg) contrast(.92) brightness(1.03)}
+.mapf::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 40px rgba(108,34,36,.35);background:radial-gradient(closest-side,transparent 70%,rgba(108,34,36,.12))}
+.pinx{display:block;position:absolute;left:50%;top:50%;width:30px;transform:translate(-50%,-100%);filter:drop-shadow(0 3px 4px rgba(0,0,0,.4));pointer-events:none;animation:drop 1.8s ease-in-out infinite}
 @keyframes drop{50%{transform:translate(-50%,calc(-100% - 6px))}}
-.m3 .tri .mapf{width:240px;height:240px;margin:14px auto 0;border-radius:50%;border:2px solid #cf9d7a;box-shadow:0 0 0 6px #fbf4ec,0 0 0 7.5px #cf9d7a,0 10px 26px rgba(0,0,0,.25)}
-.m3 .mapf iframe{height:240px;filter:sepia(.35) saturate(.85)}
-.m3 .pinx{display:block;position:absolute;left:50%;top:50%;width:26px;transform:translate(-50%,-100%);pointer-events:none}
-.m4 .tri .mapf{background:#fffdf8;border:none;border-radius:2px;padding:10px 10px 44px;transform:rotate(-1.8deg);box-shadow:0 14px 28px rgba(60,20,15,.3);margin:16px 8px 6px;overflow:visible}
-.m4 .mapf::before,.m4 .mapf::after{content:"";position:absolute;top:-10px;width:70px;height:22px;background:rgba(224,184,150,.55);z-index:2}
-.m4 .mapf::before{left:-14px;transform:rotate(-32deg)}.m4 .mapf::after{right:-14px;transform:rotate(32deg)}
-.m4 .mapf iframe{height:230px;filter:sepia(.3) saturate(.9)}
-.m4 .mcap{display:block;position:absolute;left:0;right:0;bottom:6px;font:400 26px Allura,cursive;color:#6c2224}
 </style>
 <script>
 {
@@ -240,7 +241,7 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 .cd{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:start;gap:6px;max-width:380px;margin:26px auto 18px}
 .box{aspect-ratio:1;max-width:78px;width:100%;margin:0 auto;border:1px solid rgba(241,238,226,.5);background:rgba(255,255,255,.07);border-radius:2px;display:flex;align-items:center;justify-content:center;font:500 clamp(24px,7cqw,32px) "Cormorant Garamond",serif}
 .box.t{animation:tick .45s ease-out}
-.cd small{display:block;margin-top:8px;font:500 9px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e6cdbb}
+.cd small{display:block;margin-top:8px;font:500 10px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e6cdbb}
 .dot{color:var(--cu);padding-top:24px}
 @keyframes tick{from{opacity:.35;transform:translateY(-6px)}to{opacity:1;transform:none}}
 /* countdown: gold rings that fill as time passes */
@@ -262,39 +263,105 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
    <div><div class="box">--</div><small>Minutes</small></div><span class="dot">·</span>
    <div><div class="box">--</div><small>Seconds</small></div>
   </div>
-  <p id="cdn" style="font:italic 400 18px 'Cormorant Garamond',serif;color:#efd9c8;margin:0">In Sha Allah</p>
+  <p id="cdn" style="font:italic 400 17px 'Cormorant Garamond',serif;color:rgba(239,217,200,.78);margin:0">In Sha Allah</p>
  </div>
 </section>
 
 <style>
-.hon{background:var(--m)}
-.hon p{font:italic 400 clamp(20px,5cqw,23px)/1.5 "Cormorant Garamond",serif;color:#efd9c8;max-width:21em;margin-left:auto;margin-right:auto;text-wrap:balance}
-.end{background:radial-gradient(90% 70% at 50% 30%,var(--m2),#2e0a0b);padding-bottom:max(50px,min(17vh,140px))}
-.ini{font:400 clamp(54px,15cqw,76px)/1.05 Allura,"Great Vibes",cursive;color:var(--cu2)}
-.end .d{font:500 15px "Cormorant Garamond",serif;letter-spacing:.4em;color:var(--lab);margin:6px 0 18px}
-.end p{font:400 clamp(19px,4.8cqw,22px)/1.5 "Cormorant Garamond",serif;color:#efd9c8}
-.foot{margin-top:40px;color:rgba(219,174,143,.7)}
+.bw{background:radial-gradient(90% 60% at 50% 30%,var(--m2),var(--m))}
+.bw h2{margin:0}
+.bw .sub{font:400 16px/1.6 "Cormorant Garamond",serif;color:rgba(239,217,200,.78);max-width:23em;margin:0 auto 28px;text-wrap:balance}
+.wform{position:relative;max-width:360px;margin:0 auto 34px;padding:30px 24px 28px;border-radius:20px;text-align:left;background:radial-gradient(120% 80% at 50% 20%,#fffaf3,#f4e6d8 70%,#ecd9c7);border:1.5px solid #cf9d7a;box-shadow:0 0 0 6px rgba(207,157,122,.18),0 18px 40px rgba(0,0,0,.35)}
+.wform .k{position:absolute;width:20px;height:20px;border:0 solid #b9825f}
+.wform .k1{top:9px;left:9px;border-width:2px 0 0 2px}.wform .k2{top:9px;right:9px;border-width:2px 2px 0 0}
+.wform .k3{bottom:9px;left:9px;border-width:0 0 2px 2px}.wform .k4{bottom:9px;right:9px;border-width:0 2px 2px 0}
+.wform h3{font:italic 500 22px/1.2 "Cormorant Garamond",serif;color:#6c2224;margin:0 0 16px}
+.wf{display:block;width:100%;box-sizing:border-box;margin:0 0 12px;padding:12px 14px;border:1px solid #e0c3ab;border-radius:12px;background:#fffdf9;color:#4a1a1a;font:400 15px/1.4 Jost,system-ui,sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+.wf::placeholder{color:#b08a76}.wf:focus{border-color:#cf9d7a;box-shadow:0 0 0 3px rgba(207,157,122,.25)}
+textarea.wf{resize:vertical;min-height:92px}
+.wrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+.wbtn{border:0;cursor:pointer;padding:12px 26px;border-radius:12px;background:#6c2224;color:#f6e3d2;font:600 12px/1 Jost,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 6px 16px rgba(63,15,16,.3);transition:background .2s,transform .2s}
+.wbtn:hover{background:#521a1a;transform:translateY(-1px)}.wbtn:disabled{opacity:.6;cursor:default;transform:none}
+.wok{font:400 13px/1.4 Jost,system-ui,sans-serif;color:#7a4a3a;opacity:0;transition:opacity .4s}.wok.on{opacity:1}
+.hp{position:absolute;left:-9999px}
+.wall{display:grid;gap:16px;max-width:360px;margin:0 auto}
+.wc{position:relative;text-align:left;padding:22px 24px 18px;border-radius:18px;background:linear-gradient(160deg,#fffaf3,#f1e1d2);border:1px solid rgba(207,157,122,.7);box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.wc .q{position:absolute;top:10px;right:16px;font:400 30px/1 "Cormorant Garamond",serif;color:#cf9d7a;opacity:.55}
+.wc p{font:italic 400 18px/1.6 "Cormorant Garamond",serif;color:#4a1a1a;margin:0 0 12px;white-space:pre-line;overflow-wrap:anywhere}
+.wc p[dir=rtl]{font:400 20px/1.8 Amiri,serif;font-style:normal;text-align:right}
+.wm{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.wm b{font:500 13px/1.3 Jost,system-ui,sans-serif;color:#6c2224}.wm small{font:400 11px Jost,system-ui,sans-serif;color:#a2684c;opacity:.8;white-space:nowrap}
+.wempty{font:italic 400 17px/1.5 "Cormorant Garamond",serif;color:#e6cdbb;opacity:.8;padding:10px 0}
+.wc.new{animation:wcIn .6s ease}@keyframes wcIn{from{opacity:0;transform:translateY(12px)}}
 </style>
-<section class="sec hon" id="wishes">
- <span class="dia" style="left:12%;top:26%;animation-delay:2.5s"></span><span class="dia" style="right:14%;bottom:24%;animation-delay:.5s"></span>
- <div class="wrap rv">
-  <div class="eb">Sharing the happiness</div>
-  <h2>We Would Be Honored<br>By Your Presence</h2>
-  <div class="orn">✦</div>
-  <p>Your presence will make our celebration more special, and your prayers mean more to us than anything.</p>
+<section class="sec bw" id="wishes">
+ <span class="dia" style="left:10%;top:8%;animation-delay:2.5s"></span><span class="dia" style="right:12%;top:30%;animation-delay:.5s"></span>
+ <div class="wrap">
+  <div class="rv">
+   <h2>Blessings &amp; Wishes</h2>
+   <div class="orn">✦</div>
+   <p class="sub">Your presence will make our day special, and your prayers (du'as) mean the world to us. Please share a warm note for the couple.</p>
+  </div>
+  <form class="wform rv" id="wform" autocomplete="on">
+   <span class="k k1"></span><span class="k k2"></span><span class="k k3"></span><span class="k k4"></span>
+   <h3>Write Your Blessing</h3>
+   <input class="wf" id="wname" name="name" type="text" maxlength="60" placeholder="Your name" required>
+   <textarea class="wf" id="wmsg" name="message" rows="3" maxlength="500" placeholder="Your message, du'a, or blessing for the couple…" required></textarea>
+   <input class="hp" id="whp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <div class="wrow"><button class="wbtn" type="submit">Add Blessing</button><span class="wok" id="wok" role="status">✓ Jazakallahu Khayran!</span></div>
+  </form>
+  <div class="wall" id="wall" aria-live="polite"></div>
  </div>
 </section>
 
+<style>
+.end{background:radial-gradient(80% 50% at 50% 20%,#4a1414,#2a0909 75%);border-top:1px solid rgba(207,157,122,.25)}
+.ini{font:400 clamp(54px,15cqw,76px)/1.05 Allura,"Great Vibes",cursive;color:var(--cu2)}
+.end .d{font:500 12px/1.8 Jost,system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--lab);margin:10px 0 0}
+.efoot{background:#220707;border-top:1px solid rgba(207,157,122,.16);text-align:center;padding:24px 20px calc(min(17vh,140px) + 12px + env(safe-area-inset-bottom,0px))}
+.efoot .fnav{max-width:300px}.efoot .fbl{max-width:none}
+.fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 16px;margin:0 auto 10px;max-width:280px;padding:0;list-style:none}
+.fnav a{position:relative;font:500 9.5px/2.2 Jost,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(216,180,154,.6);text-decoration:none}
+.fnav a::after{content:"";position:absolute;left:0;right:.22em;bottom:3px;height:1px;background:var(--cu);transform:scaleX(0);transition:transform .3s}
+.fnav a:hover{color:var(--cu2)}.fnav a:hover::after{transform:scaleX(1)}
+.fbl{font:italic 400 14px/1.5 "Cormorant Garamond",serif;color:rgba(207,157,122,.65)}
+.foot{margin-top:10px;font-size:9px;color:rgba(219,174,143,.42)}
+</style>
 <section class="sec end">
  <div class="wrap rv">
-  <div class="orn">✦</div>
-  <div class="ini">Fadil &amp; Aysha</div>
-  <div class="d">30 · 12 · 2026</div>
-  <p style="font-style:italic;font-size:24px;color:#fff;margin:0 0 10px">Forever Begins, In Sha Allah.</p>
-  <p>With love and gratitude,<br>we look forward to celebrating with you.</p>
-  <div class="eb foot">With duas · Manjeri</div>
+  <div class="emain">
+   <div class="orn">✦</div>
+   <div class="ini">Fadil &amp; Aysha</div>
+   <div class="d">30 December 2026<br>VP Hall · Manjeri</div>
+  </div>
  </div>
 </section>
+<footer class="efoot">
+   <ul class="fnav"><li><a href="#top">Home</a></li><li><a href="#couple">Couple</a></li><li><a href="#family">Families</a></li><li><a href="#wedding">Wedding</a></li><li><a href="#countdown">Countdown</a></li><li><a href="#wishes">Wishes</a></li></ul>
+   <div class="fbl">May your days be filled with love and laughter.</div>
+   <div class="eb foot">With duas · Manjeri</div>
+</footer>
+<script>
+/* Blessings wall. WISH_API = Google Apps Script web-app URL (shared wall for everyone).
+   Left empty, wishes are kept only on the guest's own device. */
+(()=>{const WISH_API="https://script.google.com/macros/s/AKfycbzUEGuFTGPetu5temnsXH0lDdExSEnIfFJxqbjYDWs7XPeC3jnYyKMBnzEH81clNjdJSA/exec",KEY="fadil_aysha_wishes_2026";
+const wall=document.getElementById("wall"),f=document.getElementById("wform"),ok=document.getElementById("wok");
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})};
+const local=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}};
+const card=(w,n)=>`<div class="wc${n?" new":""}"><span class="q">❝</span><p${/[\u0600-\u06FF]/.test(w.message)?' dir="rtl" lang="ar"':""}>${esc(w.message)}</p><div class="wm"><b>— ${esc(w.name)}</b><small>${fmt(w.date)}</small></div></div>`;
+const draw=(list,n)=>{wall.innerHTML=list.length?list.map((w,i)=>card(w,n&&i===0)).join(""):'<p class="wempty">Be the first to send your blessings ✦</p>'};
+const load=()=>{if(!WISH_API)return draw(local());fetch(WISH_API).then(r=>r.json()).then(l=>draw(Array.isArray(l)?l:[])).catch(()=>draw(local()))};
+f.addEventListener("submit",e=>{e.preventDefault();if(document.getElementById("whp").value)return;
+ const name=f.name.value.trim().slice(0,60),message=f.message.value.trim().slice(0,500);if(!name||!message)return;
+ const w={name,message,date:new Date().toISOString()},btn=f.querySelector("button");btn.disabled=true;
+ const done=()=>{const l=local();l.unshift(w);try{localStorage.setItem(KEY,JSON.stringify(l.slice(0,50)))}catch(e){}
+  f.reset();btn.disabled=false;ok.classList.add("on");setTimeout(()=>ok.classList.remove("on"),4000);
+  if(!WISH_API)draw(local(),1);else fetch(WISH_API).then(r=>r.json()).then(l=>draw(l,1)).catch(()=>draw(local(),1))};
+ if(!WISH_API)return done();
+ fetch(WISH_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({name,message})}).then(done,done)});
+load()})();
+</script>
 </main>
 
 <script>
@@ -350,6 +417,79 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
  x.onclick=()=>w.remove();
  // tapping anywhere else hides the × again
  document.addEventListener('click',e=>{if(!w.contains(e.target))setOpen(false)});
+}
+</script>
+<style>
+/* opening screen: tapping "Open invitation" is what lets the song start with sound */
+#opener{display:none}
+.js #opener{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(80% 60% at 50% 45%,#5a1c1d,#3f0f10 60%,#240708);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
+#opener.out{opacity:0;transform:scale(1.05);pointer-events:none}
+html.locked,html.locked body{overflow:hidden}
+.op-in{display:flex;flex-direction:column;align-items:center;padding:24px}
+.op-man{width:104px;height:104px;margin-bottom:26px;animation:slowSpin 30s linear infinite;filter:drop-shadow(0 0 8px rgba(207,157,122,.3))}
+.op-mono{font:400 44px/1.05 Allura,"Great Vibes",cursive;color:#e0b896;animation:breathe 2.4s ease-in-out infinite}
+.op-txt{margin:10px 0 28px;font:500 10.5px Jost,system-ui,sans-serif;letter-spacing:.35em;padding-left:.35em;text-transform:uppercase;color:#f1e4dc;opacity:.75}
+.op-btn{border:1px solid #cf9d7a;background:transparent;color:#e0b896;padding:14px 34px;min-height:46px;font:500 11.5px Jost,system-ui,sans-serif;letter-spacing:.25em;text-transform:uppercase;border-radius:4px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s,transform .3s}
+.op-btn:hover{background:#cf9d7a;color:#3f0f10;box-shadow:0 0 25px rgba(207,157,122,.35);transform:translateY(-2px)}
+.op-btn:active{transform:none}
+.op-btn:focus-visible{outline:2px solid #f1e4dc;outline-offset:3px}
+@keyframes slowSpin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{opacity:.55}}
+/* music button, sitting just above the location button */
+.mus{position:fixed;right:14px;bottom:calc(62px + env(safe-area-inset-bottom,0px));z-index:20;width:42px;height:42px;border-radius:50%;border:1px solid #cf9d7a;background:#6c2224;color:#e0b896;cursor:pointer;display:grid;place-items:center;padding:0;box-shadow:0 4px 14px rgba(40,10,10,.35);transition:background .25s,transform .25s}
+.mus:hover{background:#7d2a2c;transform:scale(1.08)}
+.mus:focus-visible{outline:2px solid #f1e4dc;outline-offset:3px}
+.mus svg{width:17px;height:17px;fill:currentColor}
+.mus .pa{display:none}.mus.on .pl{display:none}.mus.on .pa{display:block}
+.mus.on::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid rgba(224,184,150,.6);animation:ripple 2s ease-out infinite}
+.mus.on svg{animation:slowSpin 4s linear infinite}
+@keyframes ripple{from{transform:scale(.9);opacity:.9}to{transform:scale(1.35);opacity:0}}
+@media (min-width:700px){.mus{right:calc(50% - 215px + 16px)}}
+</style>
+<div id="opener" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+ <div class="op-in">
+  <svg class="op-man" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#cf9d7a"><circle cx="50" cy="50" r="45" stroke-width=".8" opacity=".35"/><circle cx="50" cy="50" r="35" stroke-width=".8" stroke-dasharray="4 4" opacity=".55"/><circle cx="50" cy="50" r="25" stroke-width=".6" opacity=".45"/><g stroke-width=".8" opacity=".85"><path d="M50 5v90M5 50h90M18 18l64 64M18 82l64-64"/><rect x="42" y="42" width="16" height="16" transform="rotate(45 50 50)"/></g></svg>
+  <div class="op-mono">Fadil &amp; Aysha</div>
+  <div class="op-txt">You are cordially invited</div>
+  <button class="op-btn" id="openInv">Open invitation</button>
+ </div>
+</div>
+<audio id="bgm" src="music/wildest-dreams.mp3" loop preload="metadata"></audio>
+<button class="mus" id="mus" aria-label="Play music" aria-pressed="false" title="Play music">
+ <svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+ <svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+</button>
+<script>
+{
+ const a=document.getElementById('bgm'),b=document.getElementById('mus'),op=document.getElementById('opener'),hv=document.getElementById('hv');
+ a.volume=.45;
+ let want=false;
+ const show=on=>{b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);const t=on?'Pause music':'Play music';b.title=t;b.setAttribute('aria-label',t)};
+ const play=()=>a.play().then(()=>show(true)).catch(()=>{});
+ a.addEventListener('pause',()=>show(false));a.addEventListener('play',()=>show(true));
+ b.addEventListener('click',e=>{e.stopPropagation();want=a.paused;want?play():a.pause()});
+ // like the reference: if the opener is skipped, the first touch or key starts the song
+ const ev=['pointerdown','touchstart','keydown'];
+ const first=e=>{if(e.target.closest&&e.target.closest('#mus'))return;ev.forEach(n=>removeEventListener(n,first));if(a.paused){want=true;play()}};
+ ev.forEach(n=>addEventListener(n,first,{passive:true}));
+ // pause while the tab is hidden, carry on when it comes back
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){if(!a.paused){want=true;a.pause()}}else if(want)play()});
+ const open=()=>{
+  want=true;play();
+  ev.forEach(n=>removeEventListener(n,first));
+  // replay the curtains from the start so they open with the music
+  if(hv){try{hv.currentTime=0}catch(e){}hv.play().catch(()=>{})}
+  scrollTo({top:0,behavior:'instant'});
+  op.classList.add('out');document.documentElement.classList.remove('locked');
+  setTimeout(()=>op.remove(),850);
+ };
+ // when shown inside another page (a preview frame), skip the opening screen and stay silent
+ if(self!==top){op.remove();ev.forEach(n=>removeEventListener(n,first))}
+ else{
+ document.documentElement.classList.add('locked');
+ document.getElementById('openInv').addEventListener('click',open);
+ document.getElementById('openInv').focus({preventScroll:true});
+ }
 }
 </script>
 </body>
