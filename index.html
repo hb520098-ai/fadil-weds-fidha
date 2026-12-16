@@ -62,6 +62,9 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
 .vhero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#2a0b0c;display:grid;place-items:center}
 .vhero .bg{position:absolute;inset:-40px;background:url(hero-end.jpg) center/cover;filter:blur(26px) brightness(.9);display:none}
 .vhero video{position:relative;display:block;width:100%;height:100%;object-fit:cover}
+.sdn{position:absolute;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:3;width:36px;height:36px;margin-left:-18px;border-radius:50%;display:grid;place-items:center;color:#f1e4dc;background:rgba(108,34,36,.9);border:1px solid #cf9d7a;box-shadow:0 4px 14px rgba(20,5,5,.35);backdrop-filter:blur(4px);text-decoration:none;animation:sdnBob 2.2s ease-in-out infinite}
+.sdn:hover{background:#521a1a}.sdn:focus-visible{outline:2px solid #f1e4dc;outline-offset:3px}
+@keyframes sdnBob{50%{transform:translateY(6px)}}
 /* never show the phone's own play button over the opening video */
 .vhero video::-webkit-media-controls,.vhero video::-webkit-media-controls-start-playback-button,.vhero video::-webkit-media-controls-overlay-play-button,.vhero video::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none;opacity:0}
 @media (min-aspect-ratio:3/4){.vhero .bg{display:block}.vhero video{width:auto;height:100%;aspect-ratio:9/16;box-shadow:0 0 60px rgba(30,8,8,.45)}}
@@ -83,6 +86,7 @@ h2{font:500 clamp(32px,8cqw,44px)/1.1 "Cormorant Garamond",Georgia,serif;margin:
  <h1 class="vh">Bismillah. Muhammed Fadil with Aysha Fidha, 30 December 2026</h1>
  <div class="bg" aria-hidden="true"></div>
  <video id="hv" src="hero.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+ <a class="sdn" href="#couple" aria-label="Scroll down to see more"><svg width="14" height="9" viewBox="0 0 14 9" aria-hidden="true"><path d="M1 1.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 <script>
 {
